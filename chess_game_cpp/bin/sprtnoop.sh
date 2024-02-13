@@ -14,3 +14,4 @@ cutechess-cli \
 -pgnout "sprt.pgn" \
 -debug > "$HOME/chess_game/chess_game_cpp/debug_output.txt" 2>&1
 
+
